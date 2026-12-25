@@ -8,6 +8,7 @@ import (
 	"strings"
 
 	"paulo123araujo/advent-of-code-2026/internal/day1"
+	"paulo123araujo/advent-of-code-2026/internal/day2"
 )
 
 // Solver recebe o conteúdo do arquivo de entrada e devolve a resposta.
@@ -16,6 +17,7 @@ type Solver func(input string) (string, error)
 // Registre aqui cada dia novo: days[N] = [2]Solver{dayN.Part1, dayN.Part2}
 var days = map[int][2]Solver{
 	1: {day1.Part1, day1.Part2},
+	2: {day2.Part1, day2.Part2},
 }
 
 func main() {
